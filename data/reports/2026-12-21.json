@@ -1,0 +1,99 @@
+{
+  "schema_version": 2,
+  "title": "Research Paper Daily",
+  "date": "2026-12-21",
+  "published_at": "2026-12-21T14:53:25.190Z",
+  "term_explanation_mode": "dual",
+  "metadata": {
+    "window": "近 7 天（12 月 15 日至 21 日，按出版日期日级近似）",
+    "final_recommended_count": 3,
+    "source_counts": {
+      "IOP": 2,
+      "Wiley": 1
+    },
+    "warnings": [
+      "以 Crossref 初筛，以 IOP 和 Wiley 的出版方页面确认。来源计数为入选篇数。",
+      "采用按日近似的七天回看窗口；不是三篇都在日报日上线。本期未作数字评分。"
+    ]
+  },
+  "articles": [
+    {
+      "title": "Energy-Diversion Kinetics in Lanthanide Sublattices for Real-Time and Cumulative Radiation Dosimetry",
+      "chinese_title": "同一材料实现实时与累积辐射剂量测量",
+      "journal": "Advanced Materials",
+      "publication_date": "2026-12-15",
+      "doi": "10.1002/adma.75891",
+      "url": "https://doi.org/10.1002/adma.75891",
+      "article_type": "研究论文",
+      "score_status": "not_scored",
+      "evidence_level": "abstract_sources",
+      "full_text_reviewed": false,
+      "why_worth_reading": "可比较同一材料中的即时发光与受热后释放的储存信号；这里测量的是光，不是电流。",
+      "core_findings": [
+        "用即时闪烁测剂量率，用热释光测累积剂量。系统报告的实时响应为 63 毫秒。"
+      ],
+      "tags": [
+        "剂量测量",
+        "闪烁体",
+        "热释光"
+      ],
+      "term_explanations": [],
+      "needs_verification": []
+    },
+    {
+      "title": "A compact beta particle momentum detector",
+      "chinese_title": "紧凑型 β 粒子动量探测器",
+      "journal": "Journal of Instrumentation",
+      "publication_date": "2026-12-17",
+      "doi": "10.1088/1748-0221/21/12/P12022",
+      "url": "https://doi.org/10.1088/1748-0221/21/12/P12022",
+      "article_type": "研究论文",
+      "score_status": "not_scored",
+      "evidence_level": "abstract_sources",
+      "full_text_reviewed": false,
+      "why_worth_reading": "将方向与能量分开测量，为紧凑型 β 粒子仪器提供了可比较的标定结果。",
+      "core_findings": [
+        "用薄型 CMOS 测电子方向，用塑料闪烁体和 SiPM 测能量。闪烁读出在 1 MeV 的能量分辨率为 5%。"
+      ],
+      "tags": [
+        "β 探测",
+        "CMOS",
+        "SiPM"
+      ],
+      "term_explanations": [],
+      "needs_verification": []
+    },
+    {
+      "title": "RadonCube: A compact ZnS:Ag-based scintillation detector with SiPM readout and wireless connectivity for indoor radon monitoring",
+      "chinese_title": "RadonCube：小型室内氡监测仪",
+      "journal": "Measurement Science and Technology",
+      "publication_date": "2026-12-17",
+      "doi": "10.1088/1361-6501/aed02e",
+      "url": "https://doi.org/10.1088/1361-6501/aed02e",
+      "article_type": "接收稿先行上线",
+      "score_status": "not_scored",
+      "evidence_level": "abstract_sources",
+      "full_text_reviewed": false,
+      "why_worth_reading": "可参考低计数率下积分时间与测量精度之间的取舍。",
+      "core_findings": [
+        "用涂覆 ZnS:Ag 的闪烁结构和 SiPM 读出监测室内氡，在 100–1000 Bq/m³ 的氡室中进行验证。"
+      ],
+      "tags": [
+        "氡监测",
+        "闪烁体",
+        "SiPM"
+      ],
+      "term_explanations": [],
+      "needs_verification": []
+    }
+  ],
+  "research_ideas": [],
+  "related_work_review": {
+    "status": "no_reliable_judgment",
+    "reason": "本期只核实入选论文的出版方信息和公开摘要，未开展独立查新。"
+  },
+  "publication_opportunities": {
+    "status": "no_reliable_judgment",
+    "reason": "本期只核实入选论文的出版方信息和公开摘要，未开展独立查新。"
+  }
+}

@@ -2,9 +2,16 @@
   "schema_version": 1,
   "title": "Research Paper Daily",
   "description": "面向辐射探测、闪烁体、能谱、成像与信号读出的精选科研文献雷达。",
-  "updated_at": "2026-11-10T09:41:14.530863+00:00",
-  "latest_date": "2026-11-10",
+  "updated_at": "2026-12-21T14:53:25.190Z",
+  "latest_date": "2026-12-21",
   "reports": [
+    {
+      "date": "2026-12-21",
+      "path": "reports/2026-12-21.json",
+      "article_count": 3,
+      "top_score": 0,
+      "window": "近 7 天（12 月 15 日至 21 日，按出版日期日级近似）"
+    },
     {
       "date": "2026-11-10",
       "path": "reports/2026-11-10.json",
