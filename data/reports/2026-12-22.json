@@ -1,0 +1,91 @@
+{
+  "schema_version": 2,
+  "title": "Research Paper Daily",
+  "date": "2026-12-22",
+  "published_at": "2026-12-22T00:37:41.599Z",
+  "term_explanation_mode": "dual",
+  "metadata": {
+    "window": "近 7 天（12 月 16 日至 22 日，按出版方上线日期日级近似）",
+    "final_recommended_count": 3,
+    "source_counts": {
+      "IOP": 1,
+      "Oxford Academic": 1,
+      "MDPI": 1
+    },
+    "warnings": [
+      "结合 Crossref 和公开出版方检索，逐条由 IOP、Oxford Academic 和 MDPI 的页面确认。来源计数为入选篇数。",
+      "按七天回看窗口筛选，非本日新发。结论基于出版方摘要，本期不作数字评分。"
+    ]
+  },
+  "articles": [
+    {
+      "title": "Beyond MDA: decision thresholds, detection capability and fit-for-purpose reporting in low-level gamma-ray spectrometry",
+      "chinese_title": "低水平 γ 能谱：何时算检出，何时能定量",
+      "journal": "Measurement Science and Technology",
+      "publication_date": "2026-12-18",
+      "doi": "10.1088/1361-6501/aed0d3",
+      "url": "https://doi.org/10.1088/1361-6501/aed0d3",
+      "article_type": "专题综述（已接收稿上线）",
+      "score_status": "not_scored",
+      "evidence_level": "abstract_sources",
+      "full_text_reviewed": false,
+      "why_worth_reading": "适合用来设计弱信号的报告口径，避免把“低于 MDA”直接等同于“未检出”。",
+      "core_findings": [
+        "作者区分了三个问题：谱峰是否构成检出证据、测量方法能检出多弱的信号、测量不确定度是否满足定量用途。"
+      ],
+      "tags": [
+        "γ 能谱",
+        "检出限",
+        "测量不确定度"
+      ],
+      "term_explanations": [],
+      "needs_verification": []
+    },
+    {
+      "title": "Experimental benchmarking and validation of a FLUKA-based whole-body counter model",
+      "chinese_title": "全身计数器的 FLUKA 效率模型与实验验证",
+      "journal": "Radiation Protection Dosimetry",
+      "publication_date": "2026-12-18",
+      "doi": "10.1093/rpd/ncag149",
+      "url": "https://doi.org/10.1093/rpd/ncag149",
+      "article_type": "研究论文",
+      "score_status": "not_scored",
+      "evidence_level": "abstract_sources",
+      "full_text_reviewed": false,
+      "why_worth_reading": "可参考它如何用不同源分布和位置验证效率模型，再将模拟用于不易实物标定的几何条件。",
+      "core_findings": [
+        "四台高纯锗探测器的效率模型通过点源、均匀肺部分布及局部源位测量对照；平均绝对百分比误差为 9.9%–13.2%。"
+      ],
+      "tags": [
+        "HPGe",
+        "探测效率",
+        "蒙特卡洛标定"
+      ],
+      "term_explanations": [],
+      "needs_verification": []
+    },
+    {
+      "title": "Characterization and Long-Term Performance of the MD-ICN Scintillator-Based Muon Detector in Mexico City for Space Weather Monitoring",
+      "chinese_title": "闪烁体 μ 子探测器的长期运行与效率标定",
+      "journal": "Sensors",
+      "publication_date": "2026-12-17",
+      "doi": "10.3390/s26248006",
+      "url": "https://doi.org/10.3390/s26248006",
+      "article_type": "研究论文",
+      "score_status": "not_scored",
+      "evidence_level": "abstract_sources",
+      "full_text_reviewed": false,
+      "why_worth_reading": "适合参考长期计数仪器的符合读出与效率标定，尤其是如何检查位置依赖。",
+      "core_findings": [
+        "研究用 FPGA 采集和三块闪烁体的符合配置标定通道效率；平均约 91.1%，并随粒子穿过闪烁体的位置变化。"
+      ],
+      "tags": [
+        "闪烁体",
+        "FPGA",
+        "符合计数"
+      ],
+      "term_explanations": [],
+      "needs_verification": []
+    }
+  ]
+}
