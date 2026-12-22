@@ -157,6 +157,20 @@ function sourceSummary(metadata) {
     .join(" · ") || "—";
 }
 
+function numericScore(value, status) {
+  if (status === "not_scored" || (typeof value !== "number" && (typeof value !== "string" || !value.trim()))) return null;
+  const score = Number(value);
+  return Number.isFinite(score) ? score : null;
+}
+
+function historyScoreLabel(item) {
+  if (Number(item.article_count) === 0) return "—";
+  const score = numericScore(item.top_score, item.score_status);
+  // Older indexes used zero as a placeholder without recording scoring status.
+  if (score === null || (score === 0 && !item.score_status)) return "未评分";
+  return `最高 ${score}`;
+}
+
 function evidenceTier(article) {
   const level = String(article.evidence_level || "").toLowerCase().replace(/[\s-]+/g, "_");
   const fullTextReviewed = article.full_text_reviewed === true
@@ -209,7 +223,8 @@ function summarizeWindow(windowText) {
 function renderAppendix() {
   const metadata = reportMetadata();
   const articles = state.report?.articles || [];
-  const topScore = Math.max(...articles.map((item) => Number(item.recommendation_score) || 0), 0);
+  const scores = articles.map((item) => numericScore(item.recommendation_score, item.score_status)).filter((score) => score !== null);
+  const topScore = scores.length ? Math.max(...scores) : null;
   const windowText = metadata.window || "";
   const windowSummary = summarizeWindow(windowText);
   const pendingCount = articles.filter((article) => Array.isArray(article.needs_verification) && article.needs_verification.length > 0).length;
@@ -220,14 +235,14 @@ function renderAppendix() {
   const stats = [
     ["数据状态", reviewedLabel],
     ["候选路径", candidatePath],
-    ["最高分", `${topScore} / 100`],
+    ["最高分", articles.length ? (topScore === null ? "未评分" : `${topScore} / 100`) : "—"],
     ["检索窗口", windowSummary],
     ["来源", sourceSummary(metadata)],
   ];
   const warnings = Array.isArray(metadata.warnings) ? metadata.warnings : [];
   elements.appendixStats.innerHTML = `
     <div class="provenance-grid">${stats.map(([label, value]) => `<div class="provenance-item"><span class="provenance-label">${escapeHtml(label)}</span><strong>${escapeHtml(value)}</strong></div>`).join("")}</div>
-    <p class="provenance-note">评分用于阅读排序；具体数值与结论请以原文为准。每张卡片均保留 DOI / 原文入口。</p>
+    <p class="provenance-note">如有评分，仅用于阅读排序；未评分不代表零分。具体结论请以原文为准。每张卡片均保留 DOI / 原文入口。</p>
     ${warnings.length ? `<details class="provenance-notes"><summary>查看本期检索说明</summary>${renderList(warnings)}</details>` : ""}
   `;
 }
@@ -507,7 +522,7 @@ function renderFeaturedArticle(article) {
     elements.featuredPaper.innerHTML = "";
     return;
   }
-  const score = Number(article.recommendation_score) || 0;
+  const score = numericScore(article.recommendation_score, article.score_status);
   const href = safeHref(article.url);
   const title = article.chinese_title || "中文题名待补充";
   const summary = article.why_worth_reading || article.core_findings?.[0] || "暂无摘要说明。";
@@ -525,14 +540,14 @@ function renderFeaturedArticle(article) {
         <p class="featured-summary">${escapeHtml(summary)}</p>
         ${tags.length ? `<div class="tag-row featured-tag-row">${tags.map((tag) => `<span class="tag">${escapeHtml(tag)}</span>`).join("")}</div>` : ""}
         <div class="featured-meta"><span>${escapeHtml(journal)}</span><span>${escapeHtml(date)}</span><span>${escapeHtml(article.article_type || "论文")}</span></div>
-        <div class="featured-bottom"><span class="featured-score">TOP1 ${escapeHtml(score)} 分</span>${evidenceStatus(article)}<a class="featured-link" href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">阅读原文 <span aria-hidden="true">↗</span></a></div>
+        <div class="featured-bottom"><span class="featured-score">${escapeHtml(score === null ? "本期推荐 · 未评分" : `TOP1 ${score} 分`)}</span>${evidenceStatus(article)}<a class="featured-link" href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">阅读原文 <span aria-hidden="true">↗</span></a></div>
       </div>
       ${renderFeaturedDetails(article)}
     </article>`;
 }
 
 function renderPaperCard(article) {
-  const score = Number(article.recommendation_score) || 0;
+  const score = numericScore(article.recommendation_score, article.score_status);
   const href = safeHref(article.url);
   const title = article.chinese_title || "中文题名待补充";
   const topBadge = article.top3_reason ? `<span class="top-badge">重点推荐</span>` : "";
@@ -551,7 +566,7 @@ function renderPaperCard(article) {
         ${article.why_worth_reading ? `<p class="why">${escapeHtml(article.why_worth_reading)}</p>` : ""}
         ${renderList(findings, "finding-list")}
         ${renderDetails(article, extraFindings)}
-        <div class="paper-footer"><div class="paper-footer-leading"><span class="score">${escapeHtml(score)} 分</span>${topBadge}${evidenceStatus(article)}</div></div>
+        <div class="paper-footer"><div class="paper-footer-leading"><span class="score">${escapeHtml(score === null ? "未评分" : `${score} 分`)}</span>${topBadge}${evidenceStatus(article)}</div></div>
       </article>
     </div>`;
 }
@@ -571,7 +586,7 @@ function renderHistory() {
     return `
       <button class="history-row${active ? " active" : ""}" type="button" data-history-date="${escapeHtml(item.date)}" aria-pressed="${active}">
         <span class="history-date"><strong>${escapeHtml(formatDate(item.date))}</strong><small>${escapeHtml(item.date)}</small></span>
-        <span class="history-stats"><b>${escapeHtml(item.article_count)}</b><span>精选</span><span>最高 ${escapeHtml(item.top_score ?? "—")}</span></span>
+        <span class="history-stats"><b>${escapeHtml(item.article_count)}</b><span>精选</span><span>${escapeHtml(historyScoreLabel(item))}</span></span>
         <span class="history-action">${active ? "当前日报" : "查看"}<span aria-hidden="true">→</span></span>
       </button>`;
   }).join("") : `<p class="history-empty">暂无历史日报。</p>`;

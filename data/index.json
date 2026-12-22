@@ -9,15 +9,17 @@
       "date": "2026-12-22",
       "path": "reports/2026-12-22.json",
       "article_count": 3,
-      "top_score": 0,
-      "window": "近 7 天（12 月 16 日至 22 日，按出版方上线日期日级近似）"
+      "top_score": null,
+      "window": "近 7 天（12 月 16 日至 22 日，按出版方上线日期日级近似）",
+      "score_status": "not_scored"
     },
     {
       "date": "2026-12-21",
       "path": "reports/2026-12-21.json",
       "article_count": 3,
-      "top_score": 0,
-      "window": "近 7 天（12 月 15 日至 21 日，按出版日期日级近似）"
+      "top_score": null,
+      "window": "近 7 天（12 月 15 日至 21 日，按出版日期日级近似）",
+      "score_status": "not_scored"
     },
     {
       "date": "2026-11-10",
