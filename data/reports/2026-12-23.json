@@ -1,0 +1,113 @@
+{
+  "schema_version": 2,
+  "title": "Research Paper Daily",
+  "date": "2026-12-23",
+  "published_at": "2026-12-23T00:42:05.612Z",
+  "term_explanation_mode": "dual",
+  "metadata": {
+    "window": "近 7 天（12 月 17 日至 23 日，按出版方上线日期日级近似）",
+    "final_recommended_count": 4,
+    "source_counts": {
+      "Crossref 出版方摘要": 3,
+      "Scientific Reports": 1
+    },
+    "warnings": [
+      "Crossref 近24小时及近7天查询成功；正式 DOI 元数据和出版方摘要逐条核实。部分查询限流，不能视为完整检索。",
+      "12月22日一篇属于近日窗口，其余为近7天回看；不把回看文献列为本日新发。本期不作数字评分。"
+    ]
+  },
+  "articles": [
+    {
+      "title": "Detection of Airborne Transuranic Activity Using Liquid Scintillation Counting: A Feasibility Study for Discriminating Radon Progeny from Plutonium Contamination",
+      "chinese_title": "液体闪烁计数用于空气滤膜职业辐射监测的可行性",
+      "journal": "Health Physics",
+      "publication_date": "2026-12-22",
+      "doi": "10.1097/HP.0000000000002274",
+      "article_type": "研究论文（初步可行性研究）",
+      "core_findings": [
+        "五份空气滤膜的连续测量表明，液闪计数可辅助研究持久性α信号；含大量粉尘的空白对照可能产生假阳性。研究尚不足以支持定量应用或替代实时监测。"
+      ],
+      "why_worth_reading": "对理解实验室辐射监测中自然本底、样品淬灭与假阳性有参考意义。",
+      "tags": [
+        "液体闪烁计数",
+        "辐射防护",
+        "本底干扰"
+      ],
+      "url": "https://doi.org/10.1097/HP.0000000000002274",
+      "score_status": "not_scored",
+      "evidence_level": "abstract_sources",
+      "full_text_reviewed": false,
+      "term_explanations": [],
+      "needs_verification": []
+    },
+    {
+      "title": "Fiber-coupled sub-mm³ organic scintillators for fast-neutron measurements in nuclear reactors",
+      "chinese_title": "光纤耦合亚毫米尺度有机闪烁体：民用研究堆快中子测量",
+      "journal": "Scientific Reports",
+      "publication_date": "2026-12-21",
+      "doi": "10.1038/s41598-026-84884-3",
+      "article_type": "研究论文（已接收稿提前上线）",
+      "core_findings": [
+        "研究在 EPFL CROCUS 零功率研究堆中验证了微型光纤耦合闪烁探测方案，信号在所测功率范围内保持线性。更高功率条件仍待验证。"
+      ],
+      "why_worth_reading": "可了解如何在受限空间开展局部辐射测量并将敏感读出设备与辐射场分离。",
+      "tags": [
+        "闪烁体",
+        "光纤读出",
+        "民用研究堆"
+      ],
+      "url": "https://doi.org/10.1038/s41598-026-84884-3",
+      "score_status": "not_scored",
+      "evidence_level": "abstract_sources",
+      "full_text_reviewed": false,
+      "term_explanations": [],
+      "needs_verification": []
+    },
+    {
+      "title": "Crystal Growth and Optical Properties of All-inorganic Li⁺ and Ce³⁺ Co-doped RbSr₂I₅ Scintillator",
+      "chinese_title": "Li⁺/Ce³⁺共掺 RbSr₂I₅ 无机闪烁晶体的生长与光学特性",
+      "journal": "Advanced Optical Materials",
+      "publication_date": "2026-12-21",
+      "doi": "10.1002/adom.72230",
+      "article_type": "研究论文",
+      "core_findings": [
+        "作者报告不同共掺样品具有不同的性能优势：一组光产额达到 22,700 ph/MeV，另一组的能量分辨率达到 5.67%，平均寿命缩短至 274.6 ns；这些最佳指标并非同一试样所得。"
+      ],
+      "why_worth_reading": "比较掺杂如何影响发光、能量分辨率和衰减时间，关注多指标间的取舍。",
+      "tags": [
+        "闪烁晶体",
+        "共掺杂",
+        "能量分辨率"
+      ],
+      "url": "https://doi.org/10.1002/adom.72230",
+      "score_status": "not_scored",
+      "evidence_level": "abstract_sources",
+      "full_text_reviewed": false,
+      "term_explanations": [],
+      "needs_verification": []
+    },
+    {
+      "title": "Texture-Engineered Low-Dimensional Perovskite Absorbers for Ultrastable Direct X-Ray Flat-Panel Imaging",
+      "chinese_title": "织构调控低维钙钛矿吸收层，实现稳定直接转换 X 射线平板成像",
+      "journal": "Advanced Optical Materials",
+      "publication_date": "2026-12-21",
+      "doi": "10.1002/adom.72233",
+      "article_type": "研究论文",
+      "core_findings": [
+        "研究将织构化钙钛矿吸收层与 TFT 读出结合，报告像素响应非均匀性为 2.12%，在 MTF=0.2 时空间分辨率为 4.0 lp/mm；12 个月后图像对比和空间频率特征仍相近。"
+      ],
+      "why_worth_reading": "适合了解直接转换型成像探测材料中的离子迁移、载流子收集及长期稳定性。",
+      "tags": [
+        "X射线探测",
+        "钙钛矿",
+        "材料稳定性"
+      ],
+      "url": "https://doi.org/10.1002/adom.72233",
+      "score_status": "not_scored",
+      "evidence_level": "abstract_sources",
+      "full_text_reviewed": false,
+      "term_explanations": [],
+      "needs_verification": []
+    }
+  ]
+}
