@@ -1,0 +1,91 @@
+{
+  "schema_version": 2,
+  "title": "Research Paper Daily",
+  "date": "2026-12-24",
+  "published_at": "2026-12-24T00:09:12.527Z",
+  "term_explanation_mode": "dual",
+  "metadata": {
+    "window": "近24小时（日级近似，12月23日至24日）",
+    "final_recommended_count": 3,
+    "source_counts": {
+      "Crossref": 3,
+      "出版方核实": 3
+    },
+    "warnings": [
+      "Crossref 8组关键词检索成功3组、5组限流；逐篇核对正式 DOI 与出版方日期及内容。检索不代表完整覆盖。",
+      "三篇均为12月23日上线，未扩展至7天；第三篇为会议专辑进展，模拟基准需与实测区分。本期不评分。"
+    ]
+  },
+  "articles": [
+    {
+      "title": "Evaluation of Candidate Blank Waters for Ultra-Low-Level Tritium Measurement by Electrolytic Enrichment and Liquid Scintillation Counting",
+      "chinese_title": "超低水平氚测量中的空白水选择与液闪本底",
+      "journal": "Journal of Radiation Protection and Research",
+      "publication_date": "2026-12-23",
+      "doi": "10.14407/jrpr.2026.00696",
+      "article_type": "研究论文（提前上线）",
+      "core_findings": [
+        "在测试条件下，深海水空白16次独立制样的平均计数率为2.14±0.46 cpm，最低可探测活度为0.109 Bq/L；1.38 Bq/L加标样经其校正得1.33 Bq/L。两种饮用水各仅制样一次，不能将本底差异直接归因为残余氚。"
+      ],
+      "why_worth_reading": "理解低本底液体闪烁测量的空白选择、探测限与系统偏差。",
+      "tags": [
+        "液体闪烁计数",
+        "低本底测量",
+        "剂量与辐射监测"
+      ],
+      "url": "https://doi.org/10.14407/jrpr.2026.00696",
+      "score_status": "not_scored",
+      "evidence_level": "abstract_sources",
+      "full_text_reviewed": false,
+      "term_explanations": [],
+      "needs_verification": []
+    },
+    {
+      "title": "Photon-Counting CT Angiography vs. Energy-Integrating CT Angiography for Intracranial Aneurysm Clip Imaging",
+      "chinese_title": "光子计数与能量积分 CT 的金属伪影对比",
+      "journal": "Diagnostics",
+      "publication_date": "2026-12-23",
+      "doi": "10.3390/diagnostics0004753025",
+      "article_type": "研究论文（回顾性自身配对影像研究）",
+      "core_findings": [
+        "15名患者的自身配对研究中，70 keV光子计数CTA的中位信噪比为10.45，常规能量积分CTA为5.37；55 keV结合迭代金属伪影校正有利于夹旁图像。研究比较的是不同成像协议，尚不能证明诊断准确率提升。"
+      ],
+      "why_worth_reading": "了解光子计数探测器能量分辨信息如何用于减少金属伪影和提升成像质量。",
+      "tags": [
+        "光子计数CT",
+        "能量分辨",
+        "医学成像"
+      ],
+      "url": "https://doi.org/10.3390/diagnostics0004753025",
+      "score_status": "not_scored",
+      "evidence_level": "abstract_sources",
+      "full_text_reviewed": false,
+      "term_explanations": [],
+      "needs_verification": []
+    },
+    {
+      "title": "µPPET Detector System and Benchmark Performance",
+      "chinese_title": "µPPET：利用 PET 探测模块开展宇宙线测量",
+      "journal": "Acta Physica Polonica A",
+      "publication_date": "2026-12-23",
+      "doi": "10.12693/APhysPolA.150.S319",
+      "article_type": "期刊会议专辑（探测系统进展）",
+      "core_findings": [
+        "研究报告PET探测模块改作宇宙线μ子跟踪及屋顶簇射阵列的进展，给出校准、同步和传统重建初步基准；模拟中天顶角重建误差分布的半高全宽为1.56°±0.06°。该值是簇射模拟基准，而非实测μ子跟踪角分辨率。"
+      ],
+      "why_worth_reading": "了解探测器模块复用、阵列读出同步以及重建算法的基准评估思路。",
+      "tags": [
+        "粒子探测",
+        "闪烁体读出",
+        "宇宙线",
+        "事件重建"
+      ],
+      "url": "https://doi.org/10.12693/APhysPolA.150.S319",
+      "score_status": "not_scored",
+      "evidence_level": "abstract_sources",
+      "full_text_reviewed": false,
+      "term_explanations": [],
+      "needs_verification": []
+    }
+  ]
+}
