@@ -1,0 +1,69 @@
+{
+  "schema_version": 2,
+  "title": "Research Paper Daily",
+  "date": "2026-12-25",
+  "published_at": "2026-12-25T00:18:58.111Z",
+  "term_explanation_mode": "dual",
+  "metadata": {
+    "window": "近24小时（日级近似，12月24日至25日）",
+    "final_recommended_count": 2,
+    "source_counts": {
+      "Crossref DOI核对": 2,
+      "出版方核实": 2
+    },
+    "warnings": [
+      "公开关键词检索与逐条核对，2篇均为12月24日首次上线。另有一篇候选原文及DOI暂无法直接访问，未纳入；检索不代表完整覆盖。",
+      "两篇均为模拟研究，不是实验测量。本期未评分；未逐篇通读全文。"
+    ]
+  },
+  "articles": [
+    {
+      "title": "Temperature Effects on Displacement Cascade Dynamics in InP: A Molecular Dynamics Study",
+      "chinese_title": "温度如何改变磷化铟的辐照缺陷演化",
+      "journal": "Nanomaterials",
+      "publication_date": "2026-12-24",
+      "doi": "10.3390/nano0004737679",
+      "url": "https://www.mdpi.com/2079-4991/17/1/20",
+      "article_type": "研究论文（分子动力学模拟）",
+      "core_findings": [
+        "150–900 K 的模拟中，升温促进空位与间隙原子复合，使其最终数量减少，但反位缺陷反而增多。不同类型缺陷的热演化并不一致；结果不是器件性能实测，也不能直接外推到氧化铝。"
+      ],
+      "why_worth_reading": "理解温度与辐照缺陷复合、残留之间的竞争关系，区分不同类型缺陷的演化。",
+      "tags": [
+        "辐照损伤",
+        "磷化铟",
+        "温度效应",
+        "缺陷演化"
+      ],
+      "score_status": "not_scored",
+      "evidence_level": "abstract_sources",
+      "full_text_reviewed": false,
+      "term_explanations": [],
+      "needs_verification": []
+    },
+    {
+      "title": "Simulation and Design of a Long 3He Neutron Detector Array",
+      "chinese_title": "³He 中子阵列用于 β 缓发中子测量",
+      "journal": "Particles",
+      "publication_date": "2026-12-24",
+      "doi": "10.3390/particles0004767882",
+      "url": "https://www.mdpi.com/2571-712X/10/1/2",
+      "article_type": "研究论文（蒙特卡罗模拟）",
+      "core_findings": [
+        "论文面向放射性核束实验的 β 缓发中子测量，讨论探测效率随中子能量的变化；结果为模拟预期，并非实验实测效率或缓发中子发射概率测量结果。"
+      ],
+      "why_worth_reading": "理解探测器能量响应一致性为何有利于基础核物理计数实验，以及模拟评估与实测标定的区别。",
+      "tags": [
+        "中子测量",
+        "β 缓发中子",
+        "基础核物理",
+        "蒙特卡罗模拟"
+      ],
+      "score_status": "not_scored",
+      "evidence_level": "abstract_sources",
+      "full_text_reviewed": false,
+      "term_explanations": [],
+      "needs_verification": []
+    }
+  ]
+}
