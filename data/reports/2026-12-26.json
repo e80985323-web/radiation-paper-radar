@@ -1,0 +1,73 @@
+{
+  "schema_version": 2,
+  "title": "Research Paper Daily",
+  "date": "2026-12-26",
+  "published_at": "2026-12-26T00:40:38.013Z",
+  "term_explanation_mode": "dual",
+  "metadata": {
+    "window": "近24小时（日级近似，12月25日至26日）",
+    "final_recommended_count": 2,
+    "source_counts": {
+      "出版方原文页面核实": 2,
+      "Crossref 已登记候选核对（较早未入选）": 2
+    },
+    "warnings": [
+      "两篇均由出版方明确标注12月25日上线；DOI 正在注册或未能独立解析，使用可直接访问的出版方链接。检索非完整覆盖。",
+      "本期未评分、未逐篇通读全文；CT 四分之一剂量数据为基于原始投影的低剂量模拟。"
+    ]
+  },
+  "articles": [
+    {
+      "title": "FPGA-Based Real-Time Inference of Gradient-Boosted Decision Trees for the LURAD Radiation Monitor",
+      "chinese_title": "月面辐射监测的实时粒子识别",
+      "journal": "Electronics",
+      "publication_date": "2026-12-25",
+      "doi": "10.3390/electronics0004732410",
+      "url": "https://www.mdpi.com/2079-9292/16/1/98",
+      "article_type": "研究论文（模拟与硬件时序评估）",
+      "core_findings": [
+        "面向月面空间环境辐射监测，研究将机器学习用于从探测信号估计粒子种类与能量信息。结果来自模拟数据和硬件时序分析，尚非月面飞行实测。"
+      ],
+      "why_worth_reading": "可了解辐射仪器为何采用本地处理，以及模拟验证与真实环境标定的区别。",
+      "tags": [
+        "空间辐射监测",
+        "粒子识别",
+        "信号处理",
+        "模拟验证"
+      ],
+      "score_status": "not_scored",
+      "evidence_level": "abstract_sources",
+      "full_text_reviewed": false,
+      "term_explanations": [],
+      "needs_verification": [
+        "出版方页面已上线并显示 DOI 正在注册；Crossref 暂未确认 DOI 解析。使用出版方链接。"
+      ]
+    },
+    {
+      "title": "The Quantum Paradigm of Projection-Based Image Reconstruction for Radiation Dose Reduction in CT",
+      "chinese_title": "低剂量 CT 的统计迭代重建",
+      "journal": "Sensors",
+      "publication_date": "2026-12-25",
+      "doi": "10.3390/s0004760678",
+      "url": "https://www.mdpi.com/1424-8220/27/1/98",
+      "article_type": "研究论文（低剂量模拟与影像评价）",
+      "core_findings": [
+        "用商业 CT 的标准剂量投影模拟四分之一剂量数据，统计迭代重建优于常规方法，但小肝脏病灶辨识仍不足；没有多剂量实际采集验证，不能据此认定临床可普遍减量75%。"
+      ],
+      "why_worth_reading": "提醒读者将客观重建指标与病灶辨识、真正的剂量验证分开评估。",
+      "tags": [
+        "CT",
+        "低剂量成像",
+        "迭代重建",
+        "影像质量"
+      ],
+      "score_status": "not_scored",
+      "evidence_level": "abstract_sources",
+      "full_text_reviewed": false,
+      "term_explanations": [],
+      "needs_verification": [
+        "出版方页面已上线并显示 DOI 正在注册；Crossref 请求限流，尚不能确认 DOI 已可解析。使用出版方链接。"
+      ]
+    }
+  ]
+}
