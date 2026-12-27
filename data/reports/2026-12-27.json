@@ -1,0 +1,124 @@
+{
+  "schema_version": 2,
+  "title": "Research Paper Daily",
+  "date": "2026-12-27",
+  "published_at": "2026-12-27T00:15:55.246Z",
+  "term_explanation_mode": "dual",
+  "metadata": {
+    "window": "近24小时（12月26日至27日，日级近似）＋近7天补充（12月20日至25日）",
+    "final_recommended_count": 4,
+    "source_counts": {
+      "出版方原文页面核实": 4,
+      "Crossref登记核对": 3
+    },
+    "warnings": [
+      "1篇为近24小时上线综述，其余3篇为近7天补充；不视为当天新发。",
+      "MDPI综述 DOI 正在注册；Crossref返回404，使用出版方链接。部分Crossref查询限流，检索非完整覆盖。未评分、未逐篇通读全文。"
+    ]
+  },
+  "articles": [
+    {
+      "score_status": "not_scored",
+      "evidence_level": "abstract_sources",
+      "full_text_reviewed": false,
+      "term_explanations": [],
+      "title": "AI-Assisted Dosimetry in Lutetium-177 DOTATATE Therapy for Neuroendocrine Tumors: A Narrative Review of Dose Uncertainty, Organ Protection, and Clinical Validation",
+      "chinese_title": "AI辅助镥-177治疗剂量学的不确定度与验证",
+      "journal": "Pharmaceutics",
+      "publication_date": "2026-12-26",
+      "doi": "10.3390/pharmaceutics0004696230",
+      "url": "https://www.mdpi.com/1999-4923/19/1/29",
+      "article_type": "叙述性综述",
+      "core_findings": [
+        "讨论定量SPECT、器官分割、时间-活度拟合和剂量计算中的误差；算法计算快或与蒙卡结果吻合，并不能补偿小病灶的部分容积效应，也不能直接证明治疗获益。未报告新的患者实验。"
+      ],
+      "why_worth_reading": "适合借鉴剂量测量不确定度分解和从技术性能到实际应用的分级验证思路。",
+      "tags": [
+        "核医学",
+        "剂量学",
+        "不确定度",
+        "综述"
+      ],
+      "needs_verification": [
+        "出版商确认12月26日上线，DOI正在注册；Crossref查得404，优先使用出版商网页。"
+      ]
+    },
+    {
+      "score_status": "not_scored",
+      "evidence_level": "abstract_sources",
+      "full_text_reviewed": false,
+      "term_explanations": [],
+      "title": "Explicit pixel-value correction of lateral response artifact in radiochromic film dosimetry: Evaluation of single-, double-, and triple-channel methods",
+      "chinese_title": "放射变色胶片剂量学的横向响应校正",
+      "journal": "Medical Physics",
+      "publication_date": "2026-12-25",
+      "doi": "10.1002/mp.70811",
+      "url": "https://aapm.onlinelibrary.wiley.com/doi/abs/10.1002/mp.70811",
+      "article_type": "研究论文（实测）",
+      "core_findings": [
+        "用不同辐照水平的EBT4和EBT-XD胶片在扫描仪多个横向位置反复测量。校正后，不同剂量方法的纵横扫描剂量剖面平均绝对差异为EBT4的1.4%–5.3%、EBT-XD的2.4%–6.8%；低剂量条件下中心剂量误差不一定改善。"
+      ],
+      "why_worth_reading": "可借鉴原始读出校正与剂量反演须分离验证的实验思想。",
+      "tags": [
+        "胶片剂量学",
+        "读出校正",
+        "测量误差"
+      ],
+      "needs_verification": [
+        "近7天补充；以出版商摘要为依据，完整分组数据仍需看全文。"
+      ]
+    },
+    {
+      "score_status": "not_scored",
+      "evidence_level": "abstract_sources",
+      "full_text_reviewed": false,
+      "term_explanations": [],
+      "title": "Optical Transport Modelling in Long Plastic Scintillator Strips",
+      "chinese_title": "长条塑料闪烁体光输运建模与实测",
+      "journal": "Acta Physica Polonica A",
+      "publication_date": "2026-12-23",
+      "doi": "10.12693/APhysPolA.150.S355",
+      "url": "https://appol.ifpan.edu.pl/index.php/appa/article/view/150_S355",
+      "article_type": "会议论文集研究论文（实测与Geant4）",
+      "core_findings": [
+        "在J-PET用EJ-200长条闪烁体上进行了放射源扫描，并以实验数据标定光学模拟。有效光衰减长度实测50.9±1.1 cm、模拟51.9±0.3 cm；电荷不对称法轴向定位分辨率模拟7.3 cm、实测5.21±0.58 cm，仍有差距。"
+      ],
+      "why_worth_reading": "同时提供光信号传播标定与模型局限，和闪烁体读出及探测器实验直接相关。",
+      "tags": [
+        "塑料闪烁体",
+        "SiPM",
+        "Geant4",
+        "PET",
+        "光输运"
+      ],
+      "needs_verification": [
+        "近7天补充；模拟以实测标定，不是独立验证。"
+      ]
+    },
+    {
+      "score_status": "not_scored",
+      "evidence_level": "abstract_sources",
+      "full_text_reviewed": false,
+      "term_explanations": [],
+      "title": "Fast 3D scintillation dosimetry using single view deep learning reconstruction",
+      "chinese_title": "基于单相机深度学习重建的快速三维闪烁剂量计",
+      "journal": "Medical Physics",
+      "publication_date": "2026-12-20",
+      "doi": "10.1002/mp.70804",
+      "url": "https://aapm.onlinelibrary.wiley.com/doi/full/10.1002/mp.70804",
+      "article_type": "研究论文（原型实测与模型重建）",
+      "core_findings": [
+        "单CCD配合反射镜获取三正交视图，结合模型重建立方塑料闪烁体内的剂量分布。30组实验测试的平均γ通过率为91.7%（3%/3mm、10%剂量阈值）；去除两组离群后为96.5%。单幅采集时间4秒，区别于约15.5毫秒模型推理时间。"
+      ],
+      "why_worth_reading": "连接闪烁体信号获取、三维剂量反演与实验质量验证，并明确区分采集延迟与算法延迟。",
+      "tags": [
+        "闪烁剂量计",
+        "三维重建",
+        "剂量测量"
+      ],
+      "needs_verification": [
+        "近7天补充；原型评估非患者临床效益验证。"
+      ]
+    }
+  ]
+}
