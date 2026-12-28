@@ -1,0 +1,126 @@
+{
+  "schema_version": 2,
+  "title": "Research Paper Daily",
+  "date": "2026-12-28",
+  "published_at": "2026-12-28T00:12:00.580Z",
+  "term_explanation_mode": "dual",
+  "metadata": {
+    "window": "近24小时（12月27日至28日，日级近似）未核到合格新增；近7天补充（12月21日至27日）",
+    "final_recommended_count": 4,
+    "source_counts": {
+      "Crossref": 4,
+      "IOP": 2,
+      "Oxford_Academic": 1
+    },
+    "warnings": [
+      "本期4篇均为近7天补充，不是今日新发。日级索引不能确定精确上线小时。",
+      "以出版方摘要与Crossref登记元数据核验，未逐篇通读全文；NaI(Tl)论文出版商页面不可访问，使用Crossref登记摘要。"
+    ]
+  },
+  "articles": [
+    {
+      "title": "Development of a radioisotope point level switch based on a NaI(Tl) scintillation detector and a silicon photomultiplier",
+      "chinese_title": "NaI(Tl)–SiPM 料位开关的温度稳定性研究",
+      "journal": "Global Nuclear Safety",
+      "publication_date": "2026-12-25",
+      "doi": "10.26583/gns-2026-04-04",
+      "url": "https://doi.org/10.26583/gns-2026-04-04",
+      "article_type": "研究论文",
+      "score_status": "not_scored",
+      "evidence_level": "abstract_sources",
+      "full_text_reviewed": false,
+      "why_worth_reading": "为民用工业闪烁探测器的温度漂移与热滞后分析提供直接实例。",
+      "core_findings": [
+        "实验发现计数率随温度非线性变化，升温和降温曲线因组件热惯性而不同。",
+        "在−20至+50°C验证范围内，未校正计数率变化2.5%，低于该装置5%的技术限值。"
+      ],
+      "tags": [
+        "NaI(Tl)",
+        "SiPM",
+        "温度稳定性"
+      ],
+      "term_explanations": [],
+      "needs_verification": [
+        "出版商网页无法直接打开；根据 Crossref DOI 元数据与出版方提交的摘要核查，未核全文。"
+      ]
+    },
+    {
+      "title": "Qualification of high-flux CdZnTe sensors for European XFEL applications",
+      "chinese_title": "欧洲 XFEL 高通量 CdZnTe 探测器性能验证",
+      "journal": "Journal of Instrumentation",
+      "publication_date": "2026-12-23",
+      "doi": "10.1088/1748-0221/21/12/P12035",
+      "url": "https://doi.org/10.1088/1748-0221/21/12/P12035",
+      "article_type": "研究论文",
+      "score_status": "not_scored",
+      "evidence_level": "abstract_sources",
+      "full_text_reviewed": false,
+      "why_worth_reading": "关注高瞬时通量下的电荷收集、线性与恢复速度，适合研究半导体辐射探测。",
+      "core_findings": [
+        "在实验覆盖的最高能量面密度5.5 GeV/mm²以内，CdZnTe 响应呈良好线性。",
+        "400 ns后未观测到超出电子学效应的传感器余辉或残余信号。"
+      ],
+      "tags": [
+        "CdZnTe",
+        "X射线",
+        "电荷收集"
+      ],
+      "term_explanations": [],
+      "needs_verification": [
+        "初步表征，未证明在所有通量、光子能量和设备下均有同等性能；核对 IOP 期刊目录与 Crossref 摘要，未核全文。"
+      ]
+    },
+    {
+      "title": "The impact of geometric configuration on coincidence time resolution in scintillation detectors: a comprehensive Geant4 simulation study",
+      "chinese_title": "闪烁探测器几何参数对符合时间分辨率的影响",
+      "journal": "Journal of Instrumentation",
+      "publication_date": "2026-12-23",
+      "doi": "10.1088/1748-0221/21/12/P12034",
+      "url": "https://doi.org/10.1088/1748-0221/21/12/P12034",
+      "article_type": "研究论文（仿真）",
+      "score_status": "not_scored",
+      "evidence_level": "abstract_sources",
+      "full_text_reviewed": false,
+      "why_worth_reading": "揭示探测效率与时间精度之间的取舍，为飞行时间PET的测量设计提供参考。",
+      "core_findings": [
+        "Geant4模型显示源尺寸增大时，散射使符合时间分布的半高宽增大约15%。",
+        "仿真中增加晶体厚度提高探测效率，但时间分辨率变宽超过两倍。"
+      ],
+      "tags": [
+        "闪烁体",
+        "Geant4",
+        "TOF-PET"
+      ],
+      "term_explanations": [],
+      "needs_verification": [
+        "以上为特定仿真配置所得，并非实测；核对 IOP 期刊目录与 Crossref 摘要，未核全文。"
+      ]
+    },
+    {
+      "title": "Migration of electrons during thermoluminescence: quantum mechanics wave delocalization vs classical particle localization in insulators: emphasis on LiF:Mg,Ti",
+      "chinese_title": "LiF:Mg,Ti 热释光中的电子迁移与局域化机制",
+      "journal": "Radiation Protection Dosimetry",
+      "publication_date": "2026-12-23",
+      "doi": "10.1093/rpd/ncag133",
+      "url": "https://academic.oup.com/rpd/advance-article-abstract/doi/10.1093/rpd/ncag133/9280362",
+      "article_type": "研究论文（理论）",
+      "score_status": "not_scored",
+      "evidence_level": "abstract_sources",
+      "full_text_reviewed": false,
+      "why_worth_reading": "可从局域化、迁移和复合的角度理解绝缘材料热激发信号及峰形。",
+      "core_findings": [
+        "作者提出结合量子波与经典粒子迁移/复合描述的热释光理论。",
+        "理论区分局域、半局域与能带离域机制，预测其对发光峰的强度和形状的影响。"
+      ],
+      "tags": [
+        "热释光",
+        "绝缘体",
+        "陷阱与复合"
+      ],
+      "term_explanations": [],
+      "needs_verification": [
+        "讨论针对热释光及 LiF:Mg,Ti，不可直接当作氧化铝热刺激电流的参数或实验验证。"
+      ]
+    }
+  ]
+}
