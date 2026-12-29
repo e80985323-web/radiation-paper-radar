@@ -1,0 +1,99 @@
+{
+  "schema_version": 2,
+  "title": "Research Paper Daily",
+  "date": "2026-12-29",
+  "published_at": "2026-12-29T00:58:59.248Z",
+  "term_explanation_mode": "dual",
+  "metadata": {
+    "window": "近24小时（12月28日至29日，日级近似）",
+    "final_recommended_count": 3,
+    "source_counts": {
+      "Crossref": 3,
+      "World_Journal_of_Radiology": 1
+    },
+    "warnings": [
+      "三篇均为12月28日正式在线发表，日级索引不能确定精确上线小时。CT综述此前已有in-press版本。",
+      "ACS两篇使用出版方提交的Crossref注册摘要；未逐篇通读全文。部分Crossref检索请求遇到429限制，不声称穷尽检索。"
+    ]
+  },
+  "articles": [
+    {
+      "title": "Sodium-Incorporated Low-Content Terbium-Based Metal−Organic Frameworks as a Scintillator with High Spatial Resolution",
+      "chinese_title": "钠掺杂低铽含量 MOF 闪烁体的高分辨率成像",
+      "journal": "Inorganic Chemistry",
+      "doi": "10.1021/acs.inorgchem.6c05597",
+      "article_type": "研究论文",
+      "why_worth_reading": "低稀土用量与成像性能兼顾，为柔性闪烁材料的选材提供实验依据。",
+      "core_findings": [
+        "TbHIP 报告 X 射线剂量率检测下限 34.29±0.08 nGy/s，光产额 16369±7 photons/MeV。",
+        "TbHIP@PDMS 柔性膜的空间分辨率为 18.5±0.2 lp/mm；样品成像展示不等同于临床性能验证。"
+      ],
+      "tags": [
+        "MOF",
+        "闪烁体",
+        "X射线成像"
+      ],
+      "needs_verification": [
+        "出版方页面未直接打开；以 Crossref DOI 注册摘要为依据，未核全文。"
+      ],
+      "publication_date": "2026-12-28",
+      "url": "https://doi.org/10.1021/acs.inorgchem.6c05597",
+      "score_status": "not_scored",
+      "evidence_level": "abstract_sources",
+      "full_text_reviewed": false,
+      "term_explanations": []
+    },
+    {
+      "title": "Flexible Room-Temperature Phosphorescent Scintillators with Plasticity for Conformal X-ray Imaging",
+      "chinese_title": "可塑性室温磷光闪烁体用于贴合式 X 射线成像",
+      "journal": "Journal of the American Chemical Society",
+      "doi": "10.1021/jacs.6c23453",
+      "article_type": "研究论文",
+      "why_worth_reading": "提供曲面贴合成像的有机柔性闪烁材料实例，兼顾材料形变和发光性能。",
+      "core_findings": [
+        "分子结构调整赋予材料可塑性，室温磷光量子产率提升至约7倍；这一数字并非 X 射线光产额。",
+        "材料制成的闪烁屏报告28 lp/mm，并展示柔性印刷电路板贴合成像；尚不能推广为人体成像或长期可靠性。"
+      ],
+      "tags": [
+        "有机闪烁体",
+        "柔性成像",
+        "室温磷光"
+      ],
+      "needs_verification": [
+        "以 Crossref DOI 注册摘要核验；两篇材料的 lp/mm 测量条件不同，不能直接排序。"
+      ],
+      "publication_date": "2026-12-28",
+      "url": "https://doi.org/10.1021/jacs.6c23453",
+      "score_status": "not_scored",
+      "evidence_level": "abstract_sources",
+      "full_text_reviewed": false,
+      "term_explanations": []
+    },
+    {
+      "title": "From dual-energy to photon-counting computed tomography: A narrative review and critique of emerging computed tomography technologies",
+      "chinese_title": "从双能 CT 到光子计数 CT：技术与证据比较",
+      "journal": "World Journal of Radiology",
+      "doi": "10.4329/wjr.128490",
+      "article_type": "叙述性综述",
+      "why_worth_reading": "梳理半导体直接转换探测器相对双能 CT 的技术优势与临床证据边界。",
+      "core_findings": [
+        "综述指出光子计数 CT 在空间分辨率、剂量效率和能量阈值方面具有优势；但许多研究仍以图像质量或诊断准确率为终点。",
+        "对已获得临床验证的双能 CT 应用，光子计数 CT 是否改善最终决策或成本效益仍需多中心比较。"
+      ],
+      "tags": [
+        "光子计数CT",
+        "半导体探测",
+        "医学成像"
+      ],
+      "needs_verification": [
+        "12月28日正式期刊上线；12月9日已有 in-press 记录，不是首次公开。未逐篇复核综述纳入研究。"
+      ],
+      "publication_date": "2026-12-28",
+      "url": "https://doi.org/10.4329/wjr.128490",
+      "score_status": "not_scored",
+      "evidence_level": "abstract_sources",
+      "full_text_reviewed": false,
+      "term_explanations": []
+    }
+  ]
+}
