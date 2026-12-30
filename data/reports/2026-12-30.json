@@ -1,0 +1,99 @@
+{
+  "schema_version": 2,
+  "title": "Research Paper Daily",
+  "date": "2026-12-30",
+  "published_at": "2026-12-30T00:11:55.699Z",
+  "term_explanation_mode": "dual",
+  "metadata": {
+    "window": "近24小时（12月29日至30日，日级近似）",
+    "final_recommended_count": 3,
+    "source_counts": {
+      "Crossref": 3,
+      "Nowotwory": 1
+    },
+    "warnings": [
+      "3篇均为12月29日在线登记，日级索引无法确定具体上线小时。未逐篇阅读全文；前端电路仅仿真。",
+      "剔除重复或已有早期稿的文献。"
+    ]
+  },
+  "articles": [
+    {
+      "title": "Optimization of Charge Sensitive Amplifiers for speed and noise performance in Digital X-ray Imaging Systems",
+      "chinese_title": "数字 X 射线成像的电荷灵敏前端放大器优化",
+      "journal": "Metrology and Measurement Systems",
+      "doi": "10.24425/mms.2026.764",
+      "article_type": "仿真研究",
+      "why_worth_reading": "适合关注光子计数像素读出链的噪声、速度和功耗折衷。",
+      "core_findings": [
+        "研究针对混合像素单光子计数探测器，模拟评估受限功耗下低噪声与脉冲处理速度兼顾的可行性。",
+        "摘要未给出实测芯片或系统性能验证，不能将仿真预测当成实际指标。"
+      ],
+      "tags": [
+        "电荷灵敏放大器",
+        "光子计数",
+        "X射线成像"
+      ],
+      "needs_verification": [
+        "出版方网页未直接打开；Crossref DOI 注册摘要确认题名、日期与结论。"
+      ],
+      "publication_date": "2026-12-29",
+      "url": "https://doi.org/10.24425/mms.2026.764",
+      "score_status": "not_scored",
+      "evidence_level": "abstract_sources",
+      "full_text_reviewed": false,
+      "term_explanations": []
+    },
+    {
+      "title": "In vivo dosimetry using Gafchromic films in head and neck cancer patients treated with the volumetric modulated arc therapy (VMAT) technique",
+      "chinese_title": "EBT3 胶片在头颈肿瘤旋转调强放疗中的在体剂量测量",
+      "journal": "Nowotwory. Journal of Oncology",
+      "doi": "10.5603/njo.113720",
+      "article_type": "研究论文",
+      "why_worth_reading": "展示胶片剂量计与放疗计划系统之间的实际测量偏差，适合关注剂量学验证和不确定性。",
+      "core_findings": [
+        "23名患者共68次在体测量；与计划系统点剂量和小体积剂量比较，平均相对差分别为4.5%和4.6%，标准差为9.9%和9.7%。",
+        "胶片读数总体偏高；结果限于该队列及近表面剂量，不能用于一般性剂量校正。"
+      ],
+      "tags": [
+        "EBT3",
+        "在体剂量测量",
+        "放疗"
+      ],
+      "needs_verification": [
+        "根据出版方摘要与Crossref登记日期；未核全文。"
+      ],
+      "publication_date": "2026-12-29",
+      "url": "https://doi.org/10.5603/njo.113720",
+      "score_status": "not_scored",
+      "evidence_level": "abstract_sources",
+      "full_text_reviewed": false,
+      "term_explanations": []
+    },
+    {
+      "title": "Qualitative and Quantitative Analysis of Macronutrients and Micronutrients in Forage Grasses in the Amazon Using Portable X-Ray Fluorescence (pXRF)",
+      "chinese_title": "便携式 X 射线荧光光谱的多元素定量校准",
+      "journal": "X-Ray Spectrometry",
+      "doi": "10.1002/xrs.70149",
+      "article_type": "研究论文",
+      "why_worth_reading": "实际样品的定量校准与独立数据验证，有助于理解能谱定量方法的适用边界。",
+      "core_findings": [
+        "在牧草样品中，以常规酸消解结果作对照，用一半数据建立校准、另一半验证。P、S、K、Ca、Mn、Zn 的预测 R² 大于0.80且RPD大于2.0。",
+        "铜的预测效果较弱，钼未检出；性能取决于样品和元素，不能泛化至其他基质。"
+      ],
+      "tags": [
+        "便携式XRF",
+        "能谱定量",
+        "校准"
+      ],
+      "needs_verification": [
+        "出版方网页未直接打开；以Crossref DOI注册摘要核验。"
+      ],
+      "publication_date": "2026-12-29",
+      "url": "https://doi.org/10.1002/xrs.70149",
+      "score_status": "not_scored",
+      "evidence_level": "abstract_sources",
+      "full_text_reviewed": false,
+      "term_explanations": []
+    }
+  ]
+}
