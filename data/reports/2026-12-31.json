@@ -1,0 +1,97 @@
+{
+  "schema_version": 2,
+  "title": "Research Paper Daily",
+  "date": "2026-12-31",
+  "published_at": "2026-12-31T00:55:18.207Z",
+  "term_explanation_mode": "dual",
+  "metadata": {
+    "window": "近24小时（12月30日至31日，日级近似）",
+    "final_recommended_count": 3,
+    "source_counts": {
+      "Crossref": 3
+    },
+    "warnings": [
+      "在线出版日期仅精确到日；依据出版方登记摘要，未阅读全文，不评分。",
+      "3轮关键词检索成功，按上线日期和相关性筛选，历史标题/DOI去重；没有扩大到7天。"
+    ]
+  },
+  "articles": [
+    {
+      "title": "Thermally Enhanced Luminescence and Flexible High-Resolution X-ray Imaging with a Zero-Dimensional Antimony Chloride Scintillator",
+      "chinese_title": "零维氯化锑闪烁体的热增强发光与柔性高分辨率X射线成像",
+      "journal": "ACS Applied Materials & Interfaces",
+      "publication_date": "2026-12-30",
+      "doi": "10.1021/acsami.6c20511",
+      "url": "https://doi.org/10.1021/acsami.6c20511",
+      "article_type": "原始研究",
+      "score_status": "not_scored",
+      "evidence_level": "abstract_sources",
+      "full_text_reviewed": false,
+      "why_worth_reading": "可对照柔性闪烁屏的光产额、剂量率探测限和空间分辨率，以及温度对发光的影响。",
+      "core_findings": [
+        "无铅零维氯化锑闪烁体的光产额约为4.67万 photons/MeV，报告的剂量率探测限为364 nGy/s。",
+        "聚丙烯腈复合柔性屏达到15.5 lp/mm；220–300 K范围内光致发光强度增加约40%。"
+      ],
+      "tags": [
+        "闪烁体",
+        "柔性X射线成像",
+        "光产额"
+      ],
+      "term_explanations": [],
+      "needs_verification": [
+        "95.3%为光致发光量子产率，不是X射线能量转换效率；详细测试条件需查全文。"
+      ]
+    },
+    {
+      "title": "Anthropomorphic phantom dosimetry and validation of 150–200 MeV very high-energy electron radiotherapy at CERN",
+      "chinese_title": "超高能电子放疗的人体仿真体模剂量测量与蒙特卡罗验证",
+      "journal": "Communications Physics",
+      "publication_date": "2026-12-30",
+      "doi": "10.1038/s42005-026-02857-4",
+      "url": "https://doi.org/10.1038/s42005-026-02857-4",
+      "article_type": "原始研究",
+      "score_status": "not_scored",
+      "evidence_level": "abstract_sources",
+      "full_text_reviewed": false,
+      "why_worth_reading": "用异质体模和胶片实测验证GATE/Geant4剂量模型，特别适合理解几何条件对验证可靠性的影响。",
+      "core_findings": [
+        "200 MeV异质头颈体模实验使用全局归一化1%/1 mm γ分析、20%低剂量阈值，四组单斑及两组矢状面七斑比较通过率98.7%–99.9%；两组后斜七斑分别为81.9%和97.0%。"
+      ],
+      "tags": [
+        "胶片剂量学",
+        "Geant4",
+        "医学物理"
+      ],
+      "term_explanations": [],
+      "needs_verification": [
+        "物理体模验证不等同于临床疗效或FLASH生物效应证据。"
+      ]
+    },
+    {
+      "title": "Methods for the instrumental verification of food product treatment with ionizing radiation",
+      "chinese_title": "食品电离辐照处理的仪器鉴定方法综述",
+      "journal": "Radiation Hygiene",
+      "publication_date": "2026-12-30",
+      "doi": "10.21514/1998-426x-2026-19-4-22-33",
+      "url": "https://doi.org/10.21514/1998-426x-2026-19-4-22-33",
+      "article_type": "综述",
+      "score_status": "not_scored",
+      "evidence_level": "abstract_sources",
+      "full_text_reviewed": false,
+      "why_worth_reading": "从辐射诱导信号的读出与衰减出发，了解热释光、光激发光和电子顺磁共振的适用边界。",
+      "core_findings": [
+        "综述79份资料，建议含矿物成分的香辛料或干草本用光激发光筛查、热释光复核；含纤维素或结晶糖的食品可采用电子顺磁共振。",
+        "随储存时间增长，辐照痕迹可能减弱；阴性结果需结合时间和储存条件解释。"
+      ],
+      "tags": [
+        "热释光",
+        "电子顺磁共振",
+        "辐照痕迹鉴定"
+      ],
+      "term_explanations": [],
+      "needs_verification": [
+        "各食品和方法组合的可靠检测时限仍需实验验证；不是在线剂量测量。"
+      ]
+    }
+  ]
+}
