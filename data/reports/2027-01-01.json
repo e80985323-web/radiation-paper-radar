@@ -1,0 +1,97 @@
+{
+  "schema_version": 2,
+  "title": "Research Paper Daily",
+  "date": "2027-01-01",
+  "published_at": "2027-01-01T00:49:02.311Z",
+  "term_explanation_mode": "dual",
+  "metadata": {
+    "window": "近24小时（12月31日至1月1日，日级近似）",
+    "final_recommended_count": 3,
+    "source_counts": {
+      "Crossref": 3
+    },
+    "warnings": [
+      "依据出版方登记的在线日期与摘要，日级近似，未阅读全文，不评分；未扩大到7天。"
+    ]
+  },
+  "articles": [
+    {
+      "title": "Water-Based Synthesis of Chemically Crosslinked CaWO₄:Tb³⁺ Nanocrystals Glassy Gel for Scintillation Detection",
+      "chinese_title": "水相合成化学交联钨酸钙掺铽纳米晶玻璃态凝胶用于闪烁探测",
+      "journal": "Advanced Optical Materials",
+      "publication_date": "2026-12-31",
+      "doi": "10.1002/adom.72272",
+      "url": "https://doi.org/10.1002/adom.72272",
+      "article_type": "原始研究",
+      "score_status": "not_scored",
+      "evidence_level": "abstract_sources",
+      "full_text_reviewed": false,
+      "why_worth_reading": "将稳定的柔性纳米晶材料与闪烁光产额、剂量率检测限和空间分辨率联系起来，便于比较柔性成像屏。",
+      "core_findings": [
+        "PEG配体抑制团聚，光交联形成柔性复合屏。纳米晶光致发光量子产率为72%。",
+        "在X射线激发下，柔性膜光产额为12,800 photons/MeV，空间分辨率11.76 lp/mm，报告检测限69.05 nGy/s。"
+      ],
+      "tags": [
+        "闪烁体",
+        "柔性X射线成像",
+        "纳米晶"
+      ],
+      "term_explanations": [],
+      "needs_verification": [
+        "72%为光致发光量子产率，不是X射线转换效率；成像演示尚不等于临床验证。"
+      ]
+    },
+    {
+      "title": "Unpaired deep learning synthesis of photon-counting CT material basis maps from non-contrast energy-integrating abdominal CT images",
+      "chinese_title": "基于非配对深度学习的腹部平扫CT光子计数材料基图合成",
+      "journal": "Journal of Applied Clinical Medical Physics",
+      "publication_date": "2026-12-31",
+      "doi": "10.1002/acm2.70943",
+      "url": "https://doi.org/10.1002/acm2.70943",
+      "article_type": "原始研究",
+      "score_status": "not_scored",
+      "evidence_level": "abstract_sources",
+      "full_text_reviewed": false,
+      "why_worth_reading": "提供光子计数CT数据不足时的合成数据方法，并用CT值偏差等指标检查模型效果。",
+      "core_findings": [
+        "使用30名患者的2500张常规腹部CT图像和8名患者的2500张硅基光子计数CT图像。",
+        "验证集中70 keV虚拟单能图像的区域平均CT值偏差为−8.2至−1.3 HU；40 keV为−16.1至−6.5 HU。"
+      ],
+      "tags": [
+        "PCCT",
+        "材料分解",
+        "成像算法"
+      ],
+      "term_explanations": [],
+      "needs_verification": [
+        "限于腹部非增强扫描、小样本及单一原型；合成图不等同真实能谱测量。"
+      ]
+    },
+    {
+      "title": "Photon-counting detector computed tomography for cochlear implant imaging: a systematic review of image quality, metal artifact, and radiation dose",
+      "chinese_title": "光子计数CT用于人工耳蜗成像：图像质量、金属伪影及辐射剂量系统综述",
+      "journal": "Frontiers in Neurology",
+      "publication_date": "2026-12-31",
+      "doi": "10.3389/fneur.2026.2048189",
+      "url": "https://doi.org/10.3389/fneur.2026.2048189",
+      "article_type": "系统综述",
+      "score_status": "not_scored",
+      "evidence_level": "abstract_sources",
+      "full_text_reviewed": false,
+      "why_worth_reading": "对不同CT成像方案的空间细节、伪影和剂量作综合比较，特别注意检测器与采集重建方案的区别。",
+      "core_findings": [
+        "纳入9项研究：6项在体研究共262人、3项尸体标本研究。光子计数CT通常改善电极和耳蜗显示，部分比较方案剂量更低。"
+      ],
+      "tags": [
+        "光子计数CT",
+        "金属伪影",
+        "剂量",
+        "医学成像"
+      ],
+      "term_explanations": [],
+      "needs_verification": [
+        "证据总体低至极低确定性，未研究诊断准确性或临床结局；剂量差异不应单独归因于探测器。"
+      ]
+    }
+  ]
+}
