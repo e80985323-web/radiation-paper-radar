@@ -1,0 +1,96 @@
+{
+  "schema_version": 2,
+  "title": "Research Paper Daily",
+  "date": "2027-01-02",
+  "published_at": "2027-01-02T00:22:09.852Z",
+  "term_explanation_mode": "dual",
+  "metadata": {
+    "window": "近7天补充（12月27日至1月2日，非当日新发）",
+    "final_recommended_count": 3,
+    "source_counts": {
+      "Wiley": 2,
+      "ACS": 1
+    },
+    "warnings": [
+      "近24小时未核实足够高相关新增，扩大至近7天；依据出版方明确上线日期和摘要，未阅读全文，不评分。Crossref部分查询限流，使用出版方页面交叉核对。"
+    ]
+  },
+  "articles": [
+    {
+      "title": "Interface-Controlled Crystallization of Large-Area 2D Perovskite Single Crystals as Fast X-Ray Scintillators",
+      "chinese_title": "界面调控大面积二维钙钛矿单晶快闪烁体",
+      "journal": "Laser & Photonics Reviews",
+      "publication_date": "2026-12-27",
+      "doi": "10.1002/lpor.72405",
+      "why_worth_reading": "将单晶生长、闪烁光产额、时间响应与成像屏分辨率联系起来，适合与常规快闪烁材料比较。",
+      "core_findings": [
+        "二维(TFMI)₂PbBr₄单晶的光产额为12,600 photons/MeV，闪烁衰减时间12.5 ns，10 ms时余辉0.05%。",
+        "单晶屏空间分辨率20.0 lp/mm，并展示静态和动态X射线成像。"
+      ],
+      "tags": [
+        "闪烁体",
+        "钙钛矿",
+        "高速X射线成像"
+      ],
+      "needs_verification": [
+        "12.5 ns为材料闪烁衰减参数，并非成像系统时间分辨率；余辉非零。"
+      ],
+      "url": "https://doi.org/10.1002/lpor.72405",
+      "article_type": "原始研究",
+      "score_status": "not_scored",
+      "evidence_level": "abstract_sources",
+      "full_text_reviewed": false,
+      "term_explanations": []
+    },
+    {
+      "title": "CdS/CdSe/CdS Quantum Well-Based Liquid Scintillation: Controlling Energy Deposition Pathways",
+      "chinese_title": "CdS/CdSe/CdS量子阱液体闪烁：能量沉积路径调控",
+      "journal": "ACS Applied Nano Materials",
+      "publication_date": "2026-12-28",
+      "doi": "10.1021/acsanm.6c06020",
+      "why_worth_reading": "可借鉴光致发光与辐射发光联合测量思路，区分溶剂传能和纳米晶直接吸收。",
+      "core_findings": [
+        "脂肪族溶剂中主要由纳米晶直接激发，球形量子阱尺寸增大时光输出增加；芳香族溶剂中传能作用更强，整体闪烁强度较高且尺寸依赖较弱。"
+      ],
+      "tags": [
+        "液体闪烁体",
+        "量子阱",
+        "能量转移"
+      ],
+      "needs_verification": [
+        "摘要并未给出可直接比较的绝对光产额或能量分辨率；不能据相对强度判断完整探测器性能。"
+      ],
+      "url": "https://doi.org/10.1021/acsanm.6c06020",
+      "article_type": "原始研究",
+      "score_status": "not_scored",
+      "evidence_level": "abstract_sources",
+      "full_text_reviewed": false,
+      "term_explanations": []
+    },
+    {
+      "title": "Investigating Elemental Redistribution in Biological Samples Induced During Synchrotron Nanobeam X-ray Fluorescence Imaging",
+      "chinese_title": "同步辐射纳米束XRF成像诱发样品元素迁移",
+      "journal": "X-Ray Spectrometry",
+      "publication_date": "2026-12-29",
+      "doi": "10.1002/xrs.70150",
+      "why_worth_reading": "提示高分辨元素分布图中的条纹可能来自测量诱发的样品变化，而非真实空间结构。",
+      "core_findings": [
+        "固定生物样品中Br和Cl的分布出现沿扫描方向条纹，降低累积剂量后条纹减弱；Ca、P、S等元素的分布整体符合预期。"
+      ],
+      "tags": [
+        "XRF",
+        "辐照效应",
+        "成像伪影"
+      ],
+      "needs_verification": [
+        "实验对象为化学固定细胞和组织；辐解、局部升温导致离子迁移为作者提出的可能机制，不是独立证实的普遍因果。"
+      ],
+      "url": "https://doi.org/10.1002/xrs.70150",
+      "article_type": "原始研究",
+      "score_status": "not_scored",
+      "evidence_level": "abstract_sources",
+      "full_text_reviewed": false,
+      "term_explanations": []
+    }
+  ]
+}
